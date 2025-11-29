@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+mplfinance
+vnstock
+sqlalchemy
+telebot
+psycopg2-binary
