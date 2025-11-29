@@ -6,3 +6,5 @@ vnstock
 sqlalchemy
 telebot
 psycopg2-binary
+yfinance
+matplotlib
